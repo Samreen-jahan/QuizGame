@@ -1,0 +1,157 @@
+/* Reset default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "lucida handwriting", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Body with soft gradient background */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+}
+
+/* Quiz container */
+.quiz-section {
+  background-color: white;
+  width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 40px;
+}
+
+/* Question text */
+.quiz-section h2 {
+  text-transform: lowercase;
+  font-size: 1.8rem;
+  color: #000;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Divider lines */
+.quiz-section hr {
+  border: none;
+  height: 1px;
+  background-color: #ddd;
+  margin: 20px 0;
+}
+
+/* List styling */
+.quiz-section ul {
+  list-style: none;
+}
+
+.quiz-section li {
+  margin: 12px 0;
+  background-color: #f7f8fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 25px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.quiz-section li:hover {
+  background-color: #eef3ff;
+  border-color: #b3c6ff;
+}
+
+/* Radio buttons and labels */
+input[type="radio"] {
+  margin-right: 10px;
+  accent-color: #6a82fb;
+}
+
+label {
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+}
+
+/* Submit button container */
+.btn {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Submit button styling */
+button#submit {
+  background: linear-gradient(135deg, #6a82fb, #56ccf2);
+  color: white;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button#submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 5px 15px rgba(106, 130, 251, 0.4);
+}
+
+/* ✅ Result Section Styling */
+.result {
+  text-align: center;
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 500px;
+  margin: 50px auto;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease;
+}
+
+.result h2.score-title {
+  font-size: 2rem;
+  color: #2d2d2d;
+  margin-bottom: 15px;
+}
+
+.result p.score-text {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* ✅ Stylish Play Again Button */
+.reload-button {
+  background: linear-gradient(135deg, #6a82fb, #56ccf2);
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 12px 40px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 15px rgba(86, 204, 242, 0.4);
+}
+
+.reload-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 20px rgba(106, 130, 251, 0.5);
+  background: linear-gradient(135deg, #56ccf2, #6a82fb);
+}
+
+/* ✅ Smooth Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
